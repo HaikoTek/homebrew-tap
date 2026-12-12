@@ -1,6 +1,6 @@
 cask "haikos-clean" do
-  version "1.1.2"
-  sha256 "fcff5c469148d4d9e5485846dcb9ad07a3258a9ef5547ae3040407dd26fd8197"
+  version "1.1.3"
+  sha256 "5596c20c8ceb8fd9723b536143d681d1670c222dd13a5750d168df1d36897d2f"
 
   url "https://github.com/HaikoTek/haikos-clean-app/releases/download/v#{version}/HaikosClean_#{version}_universal.dmg",
       verified: "github.com/HaikoTek/haikos-clean-app/"
